@@ -3,4 +3,6 @@ __pycache__/
 *.pyc
 instance/
 .env
-.DS_Store
+
+app/static/private_photos/
+app/static/profile_pics/
