@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Post</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-luxe sticky-top">
+
+        <div class="container-fluid px-4">
+
+            <a class="brand-mark" href="/">
+                <span class="dot"></span> Royal Blog
+            </a>
+
+            <div class="ms-auto d-flex gap-2">
+
+                <a href="/dashboard" class="btn btn-ghost">
+                    Dashboard
+                </a>
+
+                <a href="/posts" class="btn btn-ghost">
+                    My Posts
+                </a>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <main class="container py-5">
+
+        <div class="glass-card p-5">
+
+            <div class="mb-4">
+
+                <span class="hero-eyebrow">
+                    Editorial Studio
+                </span>
+
+                <h1>
+                    Create New <em>Post</em>
+                </h1>
+
+                <p class="text-ink-dim">
+                    Write and publish your next article.
+                </p>
+
+            </div>
+
+            <form method="POST">
+
+                {{ form.hidden_tag() }}
+
+                <div class="mb-4">
+
+                    <label class="form-label">
+                        Post Title
+                    </label>
+
+                    {{ form.title(
+                    class="form-control form-control-lg",
+                    placeholder="Enter your article title..."
+                    ) }}
+
+                </div>
+
+                <div class="mb-4">
+
+                    <label class="form-label">
+                        Content
+                    </label>
+
+                    {{ form.content(
+                    class="form-control",
+                    rows="12",
+                    placeholder="Start writing your story..."
+                    ) }}
+
+                </div>
+
+                <div class="glass-card mb-4">
+
+                    <h5>Coming Soon</h5>
+
+                    <ul class="mb-0">
+                        <li>Cover Image Upload</li>
+                        <li>Video Upload</li>
+                        <li>Categories</li>
+                        <li>Tags</li>
+                        <li>AI Writing Assistant</li>
+                    </ul>
+
+                </div>
+
+                <div class="d-flex gap-3">
+
+                    {{ form.submit(class="btn btn-gold") }}
+
+                    <a href="/dashboard" class="btn btn-ghost">
+                        Cancel
+                    </a>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
